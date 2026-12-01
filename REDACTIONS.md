@@ -15,3 +15,5 @@ Each listed file had whole lines replaced by `[internal operations note redacted
 | `topj/RESULTS_TOPJ.md` | 1 |
 
 Not included: `cmdline.log` of the top-journal arms (launch commands only), the machine-progress shell scripts of the design runs, internal review and planning notes.
+
+Release v1.2: `FI7/PLAN_FIXED_QUANTILE.md`, `FI7/RESULTS.md`, `FI1/PLAN.md` and `FI1/RESULTS.md` had internal operations notes (machine names, local paths, queue and ranking remarks, internal file names) replaced by "[internal operations note redacted]" or by neutral wording (the second record-curve simulator that these files compare against is called "the second simulator"). The redactions are operational only; no bar, number, hash or verdict was changed. The originals are available to referees on request.

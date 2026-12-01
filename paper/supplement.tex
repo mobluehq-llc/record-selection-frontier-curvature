@@ -22,7 +22,7 @@
 
 \author{Adam Faust}
 \affiliation{MOBLUEHQ, Inc., Long Grove, Illinois, USA}
-\date{26 November 2026}
+\date{30 November 2026}
 
 \maketitle\small
 
@@ -46,12 +46,14 @@ Numbers with the prefix S refer to this supplement. The evidence label of each m
 
 \paragraph*{Amendments CF1, CL1, CS1.} CF1: the formula, tolerance, eight schedules, seeds and bar were committed before the formula was evaluated, but the simulated means for three schedules (real, even, reflected) were already known, so we call it a pre-specified check with partly known targets, not a confirmatory bar. CL1: the assignment of models to developers, the statistic, the procedures, one sensitivity sample and the bar were committed before any clustered statistic was computed. CS1: the cells, replicates, band, bar and reading rule were committed before any size was computed.
 
+\paragraph*{Later checks (main Sec.~III.D).} Confirmatory: the bars of the expected-best-of-two study, registered in \texttt{FI7/PLAN\_FIXED\_QUANTILE.md} before the run (Table~\ref{tab:ledger}); its registered verdict was ``nothing to fix'' because the comparator bar B3a failed. Pre-registered exploratory (not counted among the confirmatory bars): the six bars of Amendment 1 (plateau calendars), committed at 09:52 on 26 November 2026, about three minutes after a 300-replicate smoke with a throwaway seed whose output was seen (the plan declares this); the registered run used fresh draws and a different seed, and its registered verdict was ``failed its validity criterion under a plateau calendar'' because its level bar B1 failed. B3b passed the frozen scorer, which counted wrong-sign rejections only at nonzero true curvature, but fails under a stricter reading that also caps directional false positives at zero curvature at 2.5\%; the two tails are unequal under skewed noise (3.5\% and 1.4\%) and the two-sided level holds. Exploratory: the 15-period calendar run, and the real-calendar noise study (plan written before the run, with a post hoc median-based re-reading).
+
 \paragraph*{Checks after outside review (exploratory).} Three plans, each committed before its run: changed dates and data for the early models, same-day ties, developer leverage and the audit under planted trends (Secs.~\ref{sup:real} and \ref{sup:audit}); the hinge comparison, with truths, selection rules, positive controls and a 90\% validity bar; and the split-task replication, with its splits, controls, intervals and reading rule (Sec.~\ref{sup:real}). The quadratic positive control of the hinge study missed its bar, so its identifiability rule is not read as a verdict.
 
-\paragraph*{Multi-benchmark audit.} Committed before any of this project's statistics was computed on the Epoch AI files (a sibling study had looked at record counts per series); code, series list and instrument checks were frozen by checksum before launch. \emph{Deviation:} the run used a different machine, four workers in place of six, and a different Python version from the plan, with the same frozen code and seeds. \emph{Not run:} the registered audit's sensitivity to the saturation rule (a later exploratory one, for the one-sided $F$ test only, is in Table~\ref{tab:satcut}). \emph{One-sided re-score:} the registered bars are two-sided. After an outside review, an amendment written before any one-sided statistic was computed fixed the one-sided definitions (the $F$ test rejects if the fitted record curvature is positive and half its $p$-value is below 0.05; the bootstrap rejects if the 5th percentile of the resampled curvatures is above zero). The bootstrap was re-run with the frozen code and seeds, and all 46{,}000 re-run intervals equalled the stored ones. The amendment's prediction that the METR reference would be oversized one-sided was wrong (\mbRefOne\%). The one-sided counts are descriptive and replace no bar.
+\paragraph*{Multi-benchmark audit.} Committed before any of this project's statistics was computed on the Epoch AI files (a sibling study had looked at record counts per series); code, series list and instrument checks were frozen by checksum before launch. \emph{Deviation:} the run used a different machine, four workers in place of six, and a different Python version from the plan, with the same frozen code and seeds. \emph{Not run:} the registered audit's sensitivity to the saturation rule (a later exploratory one, for the one-sided $F$ test only, is in Table~\ref{tab:satcut}). \emph{One-sided re-score:} the registered bars are two-sided. After an outside review, an amendment written before any one-sided statistic was computed fixed the one-sided definitions (the $F$ test rejects if the fitted record curvature is positive and half its $p$-value is below 0.05; the bootstrap rejects if the 5th percentile of the resampled curvatures is above zero). The bootstrap was re-run with the frozen code and seeds, and all 46{,}000 re-run intervals equalled the stored ones. The amendment's prediction that the METR reference would be oversized one-sided was made for the model-level bootstrap on records and was wrong (\mbRefOne\% at N0, in band); the one-sided $F$ test on the same reference was oversized (\mbRefIidOne\%, Table~\ref{tab:mbonesided}). The one-sided counts are descriptive and replace no bar.
 
 \begin{table*}[tb]
-\caption{Pre-registration status. CONF.: confirmatory, fixed before any run that bears on it (five bars; three failed). PRE-SPEC.: a pre-specified check whose formula, tolerance and bar were fixed before it was evaluated but whose targets were partly known (SM Sec.~\ref{sup:prereg}); it is not counted among the confirmatory bars. PRE-REG.: fixed in a later amendment (pre-registered exploratory). Only the two ``real data'' rows use the observed METR series; the audit rows use real scores with permuted dates.}
+\caption{Pre-registration status. CONF.: confirmatory, fixed before any run that bears on it (ten bars; four failed and one, B3b, passed the frozen scorer but failed under a stricter reading). PRE-SPEC.: a pre-specified check whose formula, tolerance and bar were fixed before it was evaluated but whose targets were partly known (SM Sec.~\ref{sup:prereg}); it is not counted among the confirmatory bars. PRE-REG.: fixed in a later amendment (pre-registered exploratory). Only the two ``real data'' rows use the observed METR series; the audit rows use real scores with permuted dates.}
 \label{tab:ledger}
 \footnotesize
 \begin{ruledtabular}
@@ -64,6 +66,18 @@ Amendment CF1 & PRE-SPEC. & closed form for the record-only curvature within tol
 Audit, bar 1 & CONF. & $F$ test on records oversized two-sided in at least half of the series & met: \mbBarOne\ of \mbN\ among valid fits (\mbIidTwoOverAtt\ if undefined fits count as non-rejections) \\
 Audit, bar 2 & CONF. & model-level bootstrap on records: size consistent with $[3,7]\%$ in at least 80\% of the series & \textbf{failed}: \mbBarTwo\ of \mbN; oversized in \mbOver\ (\mbOverPct\%), which triggers the registered falsifier (25\%) \\
 Audit, bar 3 & CONF. & the same bootstrap: pooled coverage of a planted curvature at least 0.90 for both signs, pooled relative bias below 0.25 & \textbf{failed}: coverage \mbCovPlus\ and \mbCovMinus; relative bias \mbRelBias \\
+Later, B1 level & CONF. & expected-best-of-two fit at zero curvature rejects in at most 7.5\% in all 9 settings & met: 3.7 to 5.3\% \\
+Later, B2 coverage & CONF. & coverage at least 0.92 in the 18 normal and lognormal settings (B2h, the 9 heavy-tailed settings, scope only) & met: 0.947 to 0.961 (B2h, $t_3$ settings: 0.955 to 0.964, predicted to fail) \\
+Later, B3a & CONF. & record-curve false curvature at least 30\% at zero curvature, normal noise, both non-constant schedules & \textbf{failed}: 25.8\% and 29.6\% (constant schedule 26.0\%); registered verdict under the plan's section 4: nothing to fix, replays not opened \\
+Later, B3b & CONF. & record curve wrong sign in at least 25\% in some setting, expected-best-of-two wrong sign at most 2.5\% in every setting & \textbf{passed by the frozen scorer, failed under the stricter reading}: the scorer counted wrong-sign rejections only where $c\ne0$ (record up to 37.5\%; expected-best-of-two 0\%); the plan did not say how zero-curvature cells are treated; capping directional false positives at zero curvature at 2.5\% too, it fails (maximum 3.5\%, growing, lognormal; 2.65\% under normal noise)\\
+Later, B4 & CONF. & expected-best-of-two power at least 60\% in normal-noise settings & met: 100\% \\
+Stage 0b, B1 level & PRE-REG. & expected-best-of-two level at most 7.5\% at zero curvature in all 9 constant and plateau settings & \textbf{failed}: 3.8 to 7.8\% (plateau of 9 periods, lognormal 7.8\%); registered verdict: estimator not valid under a plateau calendar \\
+Stage 0b, B2 coverage & PRE-REG. & coverage at least 0.92 in the normal and lognormal settings & met: minimum 0.922 ($t_3$ settings: minimum 0.933) \\
+Stage 0b, B3a & PRE-REG. & running-maximum false curvature at least 30\% at zero curvature, normal noise, both plateau schedules & met: 68.4\% and 44.4\% \\
+Stage 0b, B3s & PRE-REG. & significantly concave at least twice as often as convex, both plateau schedules & met: 67.8 against 0.6\% and 42.3 against 2.1\% \\
+Stage 0b, B3c & PRE-REG. & plateau of 9 periods at least 10 points above the constant schedule of the same run & met: 68.4 against 26.3\% (normal noise) \\
+Stage 0b, B4 & PRE-REG. & power at least 60\% in the normal-noise settings with $c\ne0$ & met: at least 99.99\% \\
+Later, prediction & not a bar & record curve convex on the growing and concave on the front-loaded schedule & \textbf{failed}: negative curvature on all three schedules \\
 Real data, rule & PRE-REG. & HC3 $p_{\rm up}<0.05$, audit $p_{\rm up}<0.05$ and Holm-adjusted HC3 $p_{\rm up}<0.10$ over six tests & met ($\hcPup$, $\realAuditPup$, $\holmHc$); fragile \\
 Real data, CL1 & PRE-REG. & clustered by developer: CR2 and wild cluster bootstrap $p_{\rm up}$ both below 0.05 & \textbf{not met}: \clP\ and \clWebb \\
 \end{tabular}
@@ -391,10 +405,90 @@ Series & valid & one-sided & two-sided & \shortstack{two-sided,\\of 1000} & \sho
 
 \paragraph*{Pins and seeds.} METR time-horizon 1.0 run file, SHA-256 beginning \runsSha; the release dates file, the later release, and the frozen simulator and test modules are pinned likewise (\texttt{real\_data/PINS.txt} and each run manifest). Real-data run: NumPy \numpyV, SciPy \scipyV. The seeds of every run are set in the archived code; the paired redraw for Fig.~1 uses \texttt{SeedSequence([4715, 1])}.
 
-\paragraph*{Numbers.} No result number in the main text or in this supplement is typed by hand. The script \texttt{paper/make\_numbers.py} reads the committed result files and writes the macros and table bodies, and \texttt{paper/numbers\_manifest.txt} lists the source file and key of each macro; a missing key or table row stops the build. The build also asserts the statements the text makes about the results, among them the audit's counts and denominators recomputed from the stored per-series counts. \texttt{paper/make\_figs.py} draws the figures from the same objects and asserts that they reproduce the stored values; no number in the text is taken from the redraw of Fig.~1.
+\paragraph*{Numbers.} No result number in the main text or in this supplement is typed by hand, except the text numbers of main Sec.~III.D and SM Sec.~\ref{sup:later}, typed from the scored result files of the later checks (their tables are generated, and their code and outputs ship in release v1.2). The script \texttt{paper/make\_numbers.py} reads the committed result files and writes the macros and table bodies, and \texttt{paper/numbers\_manifest.txt} lists the source file and key of each macro; a missing key or table row stops the build. The build also asserts the statements the text makes about the results, among them the audit's counts and denominators recomputed from the stored per-series counts. \texttt{paper/make\_figs.py} draws the figures from the same objects and asserts that they reproduce the stored values; no number in the text is taken from the redraw of Fig.~1.
 
-\paragraph*{What a reader cannot yet check.} The archive is public (\url{https://doi.org/10.5281/zenodo.24521481}), but the simulator has not been reimplemented independently.
+\paragraph*{What a reader cannot yet check.} The archive is public (release v1.1, \url{https://doi.org/10.5281/zenodo.24544777}), but the simulator has not been reimplemented independently.
 
+
+\section{Additional simulation checks: design and results}\label{sup:later}
+Both studies are synthetic. Source files: \texttt{FI7/results/cells.json} (27 cells; hashed scorer verdict in \texttt{verdict.json}) and \texttt{FI1/fi1\_results.json}, \texttt{FI1/fi1\_median.json}; the tables below are written from them by \texttt{paper/make\_later\_tables.py}, nothing recomputed. Neither study's code is in release v1.1; both ship in v1.2.
+
+\emph{Expected-best-of-two study (confirmatory bars; Table~\ref{tab:ledger}).} The score is a classical L-moment (U-statistic) summary \cite{hosking1990}, in the spirit of expected-best-of-$k$ reporting in machine learning \cite{dodge2019,tang2020} and distinct from inference on winners \cite{andrews2024}; it is a standardised best-of-two capability, not the frontier. There are $T=24$ periods of unit length, $t$ the period index minus 11.5. A model in period $j$ scores $0.30\,t_j+c\,t_j^2+\varepsilon$, with $c\in\{-0.015,0,+0.015\}$ and $\varepsilon$ of unit variance: normal, Student-$t$ with 3 d.f. divided by $\sqrt3$, or lognormal ($\sigma=0.75$) centred and scaled. Models per period: constant 16 (384 in all); growing, $\mathrm{round}(4\cdot16^{(j-1)/23})$, 4 to 64 (532 in all); front-loaded, the reverse. For the sorted scores $x_{(1)}\le\dots\le x_{(n)}$ of a period, the expected best of two drawn without replacement is $B_2=\frac{2}{n(n-1)}\sum_{j\ge2}(j-1)\,x_{(j)}$, which equals the mean plus half the Gini mean difference; the code computes it exactly over all pairs, not by sampling. \emph{Four estimators were registered} (plan section 2), each a quadratic least-squares fit over the 24 period values: $B_2$, the per-period median and the per-period maximum (HC3 intervals, 21 d.f.), and the running maximum of the period maxima (classical OLS interval, the usual practice). 20{,}000 data sets per setting, seed 20261126; every fit is defined, so every denominator is 20{,}000. Table~\ref{tab:laterest} summarises all four: the per-period median did as well as $B_2$ (size 4.1 to 4.9\%, coverage 0.948 to 0.961, power at least 99.9\%), so the comparable performance of the per-period median indicates that fixing the number of draws was not necessary for these improvements in the simulated settings; the per-period maximum keeps its size but loses power (down to 40.2\%). A curvature of $\pm0.015$ gives end slopes $0.30\pm0.345$, so $|q|>1$ and $\rreq$ is undefined. The registered verdict rule (plan section 4) gives ``nothing to fix'' when B3a fails, and \texttt{verdict.json} says so; the real-data replays named in the plan were not opened. The registered reversal criterion (B3b), verbatim from \texttt{FI7/PLAN\_FIXED\_QUANTILE.md}: ``In at least one cell with c != 0 the record curve is significant with the WRONG sign in at least 25\% of replicates, while top2 is significant with the wrong sign in at most 2.5\% in every cell.'' The plan does not restrict ``every cell'' to $c\ne0$. The hashed scorer (\texttt{FI7/fi7\_score.py}, line 17) applies the 2.5\% limit only to the 18 settings with $c\ne0$ (where the $B_2$ wrong-sign rate is zero) and so returns pass; the largest $B_2$ one-tail rate in the nine $c=0$ settings is 3.5\% (growing, lognormal, negative tail; 2.65\% under normal noise). B3b therefore passed by the frozen scorer, which counted wrong-sign rejections only where the true curvature is nonzero (a wrong sign is undefined at $c=0$); the registration did not say how zero-curvature cells are treated. Under the stricter reading that also caps directional false positives at zero curvature at 2.5\%, it failed (maximum 3.5\%); under skewed noise the two tails are unequal (3.5\% and 1.4\%) and the two-sided level holds (4.8\%). We do not claim an unqualified confirmatory success. A wrong sign means significant with the wrong sign, as a share of all 20{,}000 data sets. Where this section's figures differ from \texttt{FI7/RESULTS.md}, they supersede it (it printed 5.2 for the largest level, 5.25 truncated; 0.947--0.964 for the coverage of the 18 normal and lognormal settings, whose maximum is 0.961; and at most 2.6\% for the zero-curvature tails, whose maximum is 3.5\%). Location-shift identity: for scores $\mu_j+\varepsilon$ with the same zero-mean noise law in every period (all three simulated laws are centred: normal and Student-$t$ are symmetric, the lognormal is centred and scaled), $E[\max(X_1,X_2)]=\mu_j+\tfrac12E|\varepsilon_1-\varepsilon_2|$, the trend plus a constant, so $B_2$ preserves the curvature of $\mu$; if the dispersion changes across periods, it does not. Its expectation therefore does not depend on the number of models under a constant noise law, and the simulation question is finite-sample inference. Calendar settings are not varied beyond these three schedules, and nothing about the METR design or about weighting unequal period sizes is tested.
+
+\begin{table*}[tb]
+\caption{All four registered estimators, stage 0 (27 settings). Size: rejection range (\%) at zero curvature over the 9 settings. Coverage of the true curvature over the 18 normal and lognormal settings and over the 9 $t_3$ settings. Power: smallest right-sign rate (\%) over the 6 normal-noise settings with $c\ne0$ and over all 18.}
+\label{tab:laterest}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lccccc}
+Estimator & size & coverage & coverage $t_3$ & power normal & power all \\
+\hline
+\input{table_later_est.tex}
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+\begin{table*}[tb]
+\caption{Expected-best-of-two study, all 27 settings (20{,}000 data sets each). Reject: share of data sets whose 95\% interval excludes zero (\%). Cover: share whose interval contains the true curvature $c$. $+$, $-$: share of data sets with statistically significant estimates in each direction (interval wholly above, wholly below zero, \%). For $c>0$ the wrong sign is the $-$ column, for $c<0$ the $+$ column.}
+\label{tab:later7}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lllccccccc}
+ & & & \multicolumn{4}{c}{$B_2$ fit} & \multicolumn{3}{c}{running maximum} \\
+Schedule & noise & $c$ & reject & cover & $+$ & $-$ & reject & $+$ & $-$ \\
+\hline
+\input{table_later_fi7.tex}
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+\emph{Stage 0b, plateau calendars (pre-registered exploratory; Amendment 1 of the plan).} A 300-replicate smoke with a throwaway seed, whose output was seen, was run at 09:49 on 26 November 2026, and Amendment 1 was committed at 09:52, before the registered run; because the criteria cannot be shown to precede the smoke output, this stage is classed as pre-registered exploratory with fresh draws, not confirmatory. Run on a second machine on 26 November 2026 with the registered runner \texttt{FI7/fi7\_s0b.py} (sha256 ab505a2f...), scorer \texttt{FI7/fi7\_score0b.py} (d18431a4...) and seed 2026112602, 20{,}000 data sets in each of 27 settings (constant 16; plateau of 9 periods, 4 to 64 models over the first 9 periods then 64; plateau of 16 periods; the same three noise laws and curvatures). The stored output (\texttt{FI7/results\_0b/cells.json}, sha256 a6134539...; \texttt{verdict0b.json}) was copied into the repository on 30 November 2026; the scorer reproduces the stored verdict byte for byte. Registered verdict: the estimator failed its validity criterion under a plateau calendar, because bar B1 failed (largest level 7.8\%, plateau of 9 periods, lognormal noise, against 7.5\%; the other eight settings 3.8 to 6.8\%). The other five bars were met (Table~\ref{tab:ledger}): the running maximum showed false curvature in 68.4\% and 44.4\% of data sets, mostly concave, the per-period median level was 4.1 to 6.7\%, and $B_2$ power in the normal-noise settings was at least 99.99\%.
+
+\begin{table*}[tb]
+\caption{Stage 0b at zero curvature (20{,}000 data sets per row). Level of the expected-best-of-two fit and of the per-period median (\%), and running-maximum false-curvature rate with its negative (concave) and positive shares (\%).}
+\label{tab:later0b}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{llccccc}
+Schedule & noise & $B_2$ level & median level & record reject & record $-$ & record $+$ \\
+\hline
+\input{table_later_0b.tex}
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+\emph{Exploratory 15-period calendar run.} Normal noise, linear mean, 2{,}000 data sets, 15 half-year periods whose entry counts rise from 57 to about 5{,}000 (non-AI data), one of 72 exploratory cells (\texttt{FI7/explore/cross\_bx.json}): the running maximum showed false curvature in 72.7\% of data sets (72.6\% negative); rescaling the same shape to at most 64 entries gave 51.8\%. Not pre-registered.
+
+\emph{Noise-model study (exploratory; plan written before the run).} On each series' own release calendar, $y=c_0+r\,t+\sigma\varepsilon$ with the series' straight-line drift $r$ and residual $\sigma$, 20{,}000 histories per series and scenario. $\varepsilon$: normal (S0); Student-$t$ with 4 d.f. scaled to unit variance (S1); normal with $\sigma/2$ (S2). Records are strict running maxima; the record quadratic is an ordinary least-squares fit of $y$ on $(1,t_c,t_c^2)$, $t_c$ centred over all releases, valid with at least four records and a non-singular design; invalid fits are dropped and the valid count is the denominator (Table~\ref{tab:later1b}, last columns). The 24 series are METR versions 1.0 and 1.1 (which overlap) and 22 Epoch AI series. The two series flagged as having negligible drift, TriviaQA (drift over noise $x=rT/\sigma=0.01$) and Winogrande ($x=0.60$; the smallest $x$ among the 22 retained is 2.05), were named in the plan before the run, which excludes them from the counts, so METR 1.0, 1.1 and Epoch's METR suite average-score series (file \texttt{metr\_time\_horizons\_external.csv}, column \texttt{average\_score}, the audit's series of the same name, which this study takes from the audit's series list) are all among the 22; if Winogrande were counted, the normal-noise tally would be 18 of 23. The sign of a mean is called a tie if it is within two Monte Carlo standard errors. The registered bar was a negative sign in at least 17 of 22 series under every scenario; S1 failed it (1 of 22). The median column is a post hoc amendment (A1) with the same seeds, and P($+$) is the share of valid data sets with positive record curvature. The counts are tallies over overlapping series, not independent replications. The 22 here are not the 22 series of the benchmark audit (Tables~\ref{tab:mbaudit}, \ref{tab:mbonesided}): this study swaps TriviaQA and Winogrande for the two METR series and the two sets share 20; series carry the audit's labels, with ``METR v1.1 (20 models)'' here and ``METR v1.1 (reference)'' (45 models) in the audit tables. From the stored results (\texttt{FI1/RESULTS.md}): the naive record $F$ test under normal noise rejected falsely upward in 4.4\% of data sets (median over series; maximum 22\%) and downward in 13.5\% (maximum 37\%), and the median bias-corrected recovery of a planted $rr=2$ was 0.76, with power against it a median 7.5\%. Whether the heavy-tailed mean is stable is open: its standard error is about seven times the normal-noise one (ratio of the median standard errors over the 22 retained series, 0.026 and 0.0035), and a heavy tail can make the quadratic fit of a few records unstable; we treat this as a limitation, not a finding.
+
+\begin{table*}[tb]
+\caption{Noise-model study, per series (22 unflagged): mean record curvature under normal noise (S0), $t_4$ noise (S1) and half-size normal noise (S2), each with its Monte Carlo SE and sign class ($+$, $-$: statistically significant mean in each direction; tie: within two SE of zero); the registered counts of negative classes are 18, 1 and 17 of 22. Curvature in each series' own units.}
+\label{tab:later1}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lcccccccccc}
+ & \multicolumn{3}{c}{S0} & \multicolumn{3}{c}{S1} & \multicolumn{3}{c}{S2} \\
+Series & mean & SE & class & mean & SE & class & mean & SE & class \\
+\hline
+\input{table_later_fi1.tex}
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+\begin{table*}[tb]
+\caption{Noise-model study, per series, continued: $n$ models; $x=rT/\sigma$ (drift over noise across the span); S1 median record curvature (post hoc amendment) and share of valid S1 data sets with positive curvature; valid data sets of 20{,}000 under S0, S1 and S2.}
+\label{tab:later1b}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lrrrrrrr}
+Series & $n$ & $x$ & S1 median & P($+$) & valid S0 & valid S1 & valid S2 \\
+\hline
+\input{table_later_fi1b.tex}
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+\emph{Reproducibility.} The numbers of Sec.~III.D of the main text and of this section were typed from the scored result files, not written by \texttt{make\_numbers.py}; Tables~\ref{tab:later7}, \ref{tab:laterest}, \ref{tab:later0b}, \ref{tab:later1} and~\ref{tab:later1b} are generated by \texttt{make\_later\_tables.py} from the same files.
 
 \footnotesize
 \bibliography{refs}

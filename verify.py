@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""F bundle: (1) regenerate every number and table of the paper from the stored results and require identity with the shipped arXiv v18 files; (2) re-run each CLAIMS.md row's check from its evidence file. Exit 1 on any mismatch,
+"""F bundle: (1) regenerate every number and table of the paper from the stored results and require identity with the shipped paper files; (2) re-run each CLAIMS.md row's check from its evidence file. Exit 1 on any mismatch,
 unreadable evidence, or unverifiable row. Silence is never a pass (never silent).
 
 CLAIMS.md row:  | # | claim | evidence | check | status |
@@ -82,20 +82,34 @@ def regen(base):
     strip = lambda p: "\n".join(l for l in p.read_text().splitlines() if not l.startswith("% generated"))
     bad = 0; names = ["numbers.tex"] + sorted(p.name for p in paper.glob("table_*.tex"))
     for nme in names:
-        if not (tmp / nme).is_file() or strip(tmp / nme) != strip(paper / nme): print("FAIL  regen: " + nme + " differs from the shipped arXiv v18 file"); bad += 1
+        if not (tmp / nme).is_file() or strip(tmp / nme) != strip(paper / nme): print("FAIL  regen: " + nme + " differs from the shipped file"); bad += 1
     nm = len((tmp / "numbers.tex").read_text().split("\\newcommand")) - 1
     nmi = len(re.findall(r"^[A-Za-z]+ = ", (paper / "numbers_manifest.txt").read_text(), re.M))
     if nm != nmi: print(f"FAIL  regen: {nm} macros vs {nmi} manifest lines"); bad += 1
     if (tmp / "numbers_manifest.txt").read_text() != (paper / "numbers_manifest.txt").read_text(): print("FAIL  regen: numbers_manifest.txt differs"); bad += 1
-    if not bad: print(f"PASS  regen: numbers.tex ({nm} macros) and {len(names)-1} tables regenerated from stored results and identical to the shipped arXiv v18 files")
+    if not bad: print(f"PASS  regen: numbers.tex ({nm} macros) and {len(names)-1} tables regenerated from stored results and identical to the shipped paper files")
     shutil.rmtree(tmp.parent); return bad
+
+def regen_later(base):
+    """v1.2: rewrite the five later-check tables (paper/table_later_*.tex) from FI7/ and FI1/ stored results in a temp copy and require identity."""
+    import subprocess, tempfile, shutil
+    root = Path(tempfile.mkdtemp()); 
+    for d in ("paper", "FI7", "FI1"): shutil.copytree(base / d, root / d)
+    r = subprocess.run([sys.executable, "-I", "make_later_tables.py"], cwd=root / "paper", capture_output=True, text=True)
+    if r.returncode: print("FAIL  regen-later: make_later_tables.py exited", r.returncode, r.stderr[-400:]); return 1
+    bad = 0; names = sorted(p.name for p in (base / "paper").glob("table_later_*.tex"))
+    for nme in names:
+        if (root / "paper" / nme).read_bytes() != (base / "paper" / nme).read_bytes(): print("FAIL  regen-later: " + nme + " differs"); bad += 1
+    if not names: print("FAIL  regen-later: no table_later_*.tex shipped"); bad += 1
+    if not bad: print(f"PASS  regen-later: {len(names)} later-check tables regenerated from FI7/ and FI1/ stored results and identical to the shipped files")
+    shutil.rmtree(root); return bad
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     allow_manual = "--allow-manual" in sys.argv
     if not args: sys.exit("usage: verify.py CLAIMS.md [--allow-manual]")
     cp = Path(args[0]); base = cp.parent
-    n = 1; bad = regen(base); manual = []
+    n = 1; bad = regen(base) + regen_later(base); manual = []
     for ln, num, claim, ev, check, status in rows(cp.read_text()):
         if status.lower() == "dropped": print(f"SKIP  #{num} (dropped)"); continue
         n += 1

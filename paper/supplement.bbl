@@ -6,7 +6,7 @@
 %Control: page (0) single
 %Control: year (1) truncated
 %Control: production of eprint (0) enabled
-\begin{thebibliography}{4}%
+\begin{thebibliography}{8}%
 \makeatletter
 \providecommand \@ifxundefined [1]{%
  \@ifx{#1\undefined}
@@ -91,4 +91,51 @@
   (\texttt{benchmark\_data.zip})}},\ \bibinfo {howpublished}
   {\url{https://epoch.ai/data}} (\bibinfo {year} {2026}),\ \bibinfo {note}
   {retrieved 23 November 2026; CC BY 4.0}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hosking}(1990)}]{hosking1990}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~R.~M.}\
+  \bibnamefont {Hosking}},\ }\bibfield  {title} {\bibinfo {title} {{L}-moments:
+  analysis and estimation of distributions using linear combinations of order
+  statistics},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {J.
+  R. Stat. Soc. B}\ }\textbf {\bibinfo {volume} {52}},\ \bibinfo {pages} {105}
+  (\bibinfo {year} {1990})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Dodge}\ \emph {et~al.}(2019)\citenamefont {Dodge},
+  \citenamefont {Gururangan}, \citenamefont {Card}, \citenamefont {Schwartz},\
+  and\ \citenamefont {Smith}}]{dodge2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Dodge}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Gururangan}},
+  \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Card}}, \bibinfo {author}
+  {\bibfnamefont {R.}~\bibnamefont {Schwartz}},\ and\ \bibinfo {author}
+  {\bibfnamefont {N.~A.}\ \bibnamefont {Smith}},\ }\bibfield  {title} {\bibinfo
+  {title} {Show your work: improved reporting of experimental results},\ }in\
+  \href {https://doi.org/10.18653/v1/D19-1224} {\emph {\bibinfo {booktitle}
+  {Proc. EMNLP-IJCNLP 2019}}}\ (\bibinfo {year} {2019})\ pp.\ \bibinfo {pages}
+  {2185--2194}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Tang}\ \emph {et~al.}(2020)\citenamefont {Tang},
+  \citenamefont {Lee}, \citenamefont {Xin}, \citenamefont {Liu}, \citenamefont
+  {Yu},\ and\ \citenamefont {Lin}}]{tang2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Tang}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Lee}}, \bibinfo
+  {author} {\bibfnamefont {J.}~\bibnamefont {Xin}}, \bibinfo {author}
+  {\bibfnamefont {X.}~\bibnamefont {Liu}}, \bibinfo {author} {\bibfnamefont
+  {Y.}~\bibnamefont {Yu}},\ and\ \bibinfo {author} {\bibfnamefont
+  {J.}~\bibnamefont {Lin}},\ }\bibfield  {title} {\bibinfo {title} {Showing
+  your work doesn't always work},\ }in\ \href
+  {https://doi.org/10.18653/v1/2020.acl-main.246} {\emph {\bibinfo {booktitle}
+  {Proc. 58th Annual Meeting of the Association for Computational
+  Linguistics}}}\ (\bibinfo {year} {2020})\ pp.\ \bibinfo {pages}
+  {2766--2772}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Andrews}\ \emph {et~al.}(2024)\citenamefont
+  {Andrews}, \citenamefont {Kitagawa},\ and\ \citenamefont
+  {McCloskey}}]{andrews2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {I.}~\bibnamefont
+  {Andrews}}, \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Kitagawa}},\
+  and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {McCloskey}},\
+  }\bibfield  {title} {\bibinfo {title} {Inference on winners},\ }\href@noop {}
+  {\bibfield  {journal} {\bibinfo  {journal} {Q. J. Econ.}\ }\textbf {\bibinfo
+  {volume} {139}},\ \bibinfo {pages} {305} (\bibinfo {year}
+  {2024})}\BibitemShut {NoStop}%
 \end{thebibliography}%

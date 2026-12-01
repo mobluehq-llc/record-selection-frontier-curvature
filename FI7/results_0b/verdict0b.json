@@ -1,0 +1,16 @@
+{
+ "B1": false,
+ "B2": true,
+ "B2h_t3": true,
+ "B3a": true,
+ "B3s_concave": true,
+ "B3c_calendar_contrast": true,
+ "B4": true,
+ "record_false_curvature": {
+  "plateau9": 0.6836,
+  "plateau16": 0.444,
+  "constant": 0.2626
+ },
+ "verdict": "ESTIMATOR NOT VALID UNDER A PLATEAU CALENDAR",
+ "reps": 20000
+}

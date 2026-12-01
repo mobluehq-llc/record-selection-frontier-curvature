@@ -34,3 +34,7 @@ Some of these files were pinned by SHA-256 before the runs (`real_data/PINS.txt`
 Line-level redactions of internal operations notes in the narrative files (`*.md`, logs) are recorded in `REDACTIONS.md`.
 
 Release v1.1: `paper/make_numbers.py` was replaced by the v18 builder with the same path patch re-applied (bundle sha256 `fe9a13d101085765dddc5bb9fcaa0f235a45784c2feb38ef45122ffc8a056a3e`); the v1.0 row above records the v10 builder.
+| `FI1/run_fi1.py` | `9cca4a65bf02c2b94c75fd76168c59df036817f738f73508099331a4513e3cd4` | `3ca696511ff8765e42a9d33ad758f67aefbd07e6063aa6196d4aabc56d499a1c` |
+| `FI7/explore/fi7_bx_cross.py` | `e03b55ca77dab3542ae98affe4daa4ee8895b30f780b5dbcdb5e4cb90d9cbac4` | `8ad0994b158b647882876c6ef080e71a7a0beb336514e16e1f88e7f90c776559` |
+
+Release v1.2 additions: `FI1/run_fi1.py` (one docstring line: a local path replaced by a placeholder; the registered hash in `FI1/SCRIPTS_SHA256.txt` names the original) and `FI7/explore/fi7_bx_cross.py` (docstring header only: internal names replaced; RESULTS.md cites the original hash). The registered runners and scorers `FI7/fi7_run.py`, `fi7_score.py`, `fi7_s0b.py`, `fi7_score0b.py` and `FI1/run_fi1_median.py` are unchanged (their hashes equal those in the plans).

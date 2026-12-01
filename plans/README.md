@@ -19,3 +19,5 @@ f0c8323df24bfbd1907cbbfe05ce71e7cd7c999a638e96104f21392d40d1ea82  11_hinge_4a0bf
 c870593a20affb53d7fd7af940bc1c00eac5f89eb52ab4a59a2298360ac54b5e  12_split_task_1a65771.md
 0a197f63236a455e630db8c38a49537931762ef712a58a470a2a19675f04309f  13_numbers_manifest.txt
 ```
+
+Release v1.2: the plans of the two later checks (F-I7, stage 0 and Amendment 1; F-I1 and its Amendment A1) are `FI7/PLAN_FIXED_QUANTILE.md` and `FI1/PLAN.md`, redacted as described in `REDACTIONS.md`; the SHA-256 of the registered runners and scorers is inside them.

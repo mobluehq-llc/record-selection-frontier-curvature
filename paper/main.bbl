@@ -6,7 +6,7 @@
 %Control: page (0) single
 %Control: year (1) truncated
 %Control: production of eprint (0) enabled
-\begin{thebibliography}{30}%
+\begin{thebibliography}{34}%
 \makeatletter
 \providecommand \@ifxundefined [1]{%
  \@ifx{#1\undefined}
@@ -69,6 +69,14 @@
   {AI} ability to complete long software tasks}} (\bibinfo {year} {2025}),\
   \bibinfo {note} {26 authors; arXiv listing},\ \Eprint
   {https://arxiv.org/abs/2503.14499} {arXiv:2503.14499} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{METR}}(2026{\natexlab{a}})}]{metr2026limits}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{METR}}},\ }\href@noop
+  {} {\bibinfo {title} {Clarifying limitations of time horizon}},\ \bibinfo
+  {howpublished} {22 January 2026,
+  \url{https://metr.substack.com/p/2026-01-22-time-horizon-limitations}}
+  (\bibinfo {year} {2026}{\natexlab{a}}),\ \bibinfo {note} {accessed 23
+  November 2026}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Denain}\ and\ \citenamefont
   {Barry}(2026)}]{denain2026}%
   \BibitemOpen
@@ -79,14 +87,6 @@
   \url{https://epoch.ai/blog/have-ai-capabilities-accelerated}} (\bibinfo
   {year} {2026}),\ \bibinfo {note} {accessed 23 November 2026}\BibitemShut
   {NoStop}%
-\bibitem [{\citenamefont {{METR}}(2026{\natexlab{a}})}]{metr2026limits}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{METR}}},\ }\href@noop
-  {} {\bibinfo {title} {Clarifying limitations of time horizon}},\ \bibinfo
-  {howpublished} {22 January 2026,
-  \url{https://metr.substack.com/p/2026-01-22-time-horizon-limitations}}
-  (\bibinfo {year} {2026}{\natexlab{a}}),\ \bibinfo {note} {accessed 23
-  November 2026}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Nguyen}\ and\ \citenamefont
   {Fithian}(2026)}]{nguyen2026}%
   \BibitemOpen
@@ -202,6 +202,63 @@
   {journal} {\bibinfo  {journal} {Econometrica}\ }\textbf {\bibinfo {volume}
   {47}},\ \bibinfo {pages} {153} (\bibinfo {year} {1979})}\BibitemShut
   {NoStop}%
+\bibitem [{\citenamefont {Berk}\ \emph {et~al.}(2013)\citenamefont {Berk},
+  \citenamefont {Brown}, \citenamefont {Buja}, \citenamefont {Zhang},\ and\
+  \citenamefont {Zhao}}]{berk2013}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Berk}}, \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {Brown}},
+  \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Buja}}, \bibinfo {author}
+  {\bibfnamefont {K.}~\bibnamefont {Zhang}},\ and\ \bibinfo {author}
+  {\bibfnamefont {L.}~\bibnamefont {Zhao}},\ }\bibfield  {title} {\bibinfo
+  {title} {Valid post-selection inference},\ }\href@noop {} {\bibfield
+  {journal} {\bibinfo  {journal} {Ann. Statist.}\ }\textbf {\bibinfo {volume}
+  {41}},\ \bibinfo {pages} {802} (\bibinfo {year} {2013})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Lee}\ \emph {et~al.}(2016)\citenamefont {Lee},
+  \citenamefont {Sun}, \citenamefont {Sun},\ and\ \citenamefont
+  {Taylor}}]{lee2016}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~D.}\ \bibnamefont
+  {Lee}}, \bibinfo {author} {\bibfnamefont {D.~L.}\ \bibnamefont {Sun}},
+  \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Sun}},\ and\ \bibinfo
+  {author} {\bibfnamefont {J.~E.}\ \bibnamefont {Taylor}},\ }\bibfield  {title}
+  {\bibinfo {title} {Exact post-selection inference, with application to the
+  lasso},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {Ann.
+  Statist.}\ }\textbf {\bibinfo {volume} {44}},\ \bibinfo {pages} {907}
+  (\bibinfo {year} {2016})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Aigner}\ \emph {et~al.}(1977)\citenamefont {Aigner},
+  \citenamefont {Lovell},\ and\ \citenamefont {Schmidt}}]{aigner1977}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Aigner}}, \bibinfo {author} {\bibfnamefont {C.~A.~K.}\ \bibnamefont
+  {Lovell}},\ and\ \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Schmidt}},\ }\bibfield  {title} {\bibinfo {title} {Formulation and
+  estimation of stochastic frontier production function models},\ }\href
+  {https://doi.org/10.1016/0304-4076(77)90052-5} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Econometrics}\ }\textbf {\bibinfo {volume} {6}},\
+  \bibinfo {pages} {21} (\bibinfo {year} {1977})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Meeusen}\ and\ \citenamefont {van~den
+  Broeck}(1977)}]{meeusen1977}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {W.}~\bibnamefont
+  {Meeusen}}\ and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {van~den
+  Broeck}},\ }\bibfield  {title} {\bibinfo {title} {Efficiency estimation from
+  {Cobb-Douglas} production functions with composed error},\ }\href@noop {}
+  {\bibfield  {journal} {\bibinfo  {journal} {Int. Econ. Rev.}\ }\textbf
+  {\bibinfo {volume} {18}},\ \bibinfo {pages} {435} (\bibinfo {year}
+  {1977})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Franke}\ \emph {et~al.}(2012)\citenamefont {Franke},
+  \citenamefont {Wergen},\ and\ \citenamefont {Krug}}]{franke2012}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Franke}}, \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Wergen}},\
+  and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Krug}},\ }\bibfield
+  {title} {\bibinfo {title} {Correlations of record events as a test for
+  heavy-tailed distributions},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.108.064101} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {108}},\
+  \bibinfo {pages} {064101} (\bibinfo {year} {2012})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Horvitz}\ and\ \citenamefont
   {Thompson}(1952)}]{horvitz1952}%
   \BibitemOpen
@@ -275,8 +332,7 @@
   {Holm}},\ }\bibfield  {title} {\bibinfo {title} {A simple sequentially
   rejective multiple test procedure},\ }\href@noop {} {\bibfield  {journal}
   {\bibinfo  {journal} {Scand. J. Stat.}\ }\textbf {\bibinfo {volume} {6}},\
-  \bibinfo {pages} {65} (\bibinfo {year} {1979})},\ \bibinfo {note}
-  {\url{https://www.jstor.org/stable/4615733}}\BibitemShut {NoStop}%
+  \bibinfo {pages} {65} (\bibinfo {year} {1979})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Bell}\ and\ \citenamefont
   {McCaffrey}(2002)}]{bell2002}%
   \BibitemOpen
@@ -285,10 +341,8 @@
   {McCaffrey}},\ }\bibfield  {title} {\bibinfo {title} {Bias reduction in
   standard errors for linear regression with multi-stage samples},\ }\href@noop
   {} {\bibfield  {journal} {\bibinfo  {journal} {Surv. Methodol.}\ }\textbf
-  {\bibinfo {volume} {28}},\ \bibinfo {pages} {169} (\bibinfo {year} {2002})},\
-  \bibinfo {note}
-  {\url{https://www150.statcan.gc.ca/n1/pub/12-001-x/2002002/article/9058-eng.htm}}\BibitemShut
-  {NoStop}%
+  {\bibinfo {volume} {28}},\ \bibinfo {pages} {169} (\bibinfo {year}
+  {2002})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Imbens}\ and\ \citenamefont
   {Koles{\'a}r}(2016)}]{imbens2016}%
   \BibitemOpen
@@ -326,19 +380,11 @@
   May 2026, \url{https://metr.org/blog/2026-05-19-frontier-risk-report/}}
   (\bibinfo {year} {2026}{\natexlab{b}}),\ \bibinfo {note} {table E.3 (Appendix
   E); accessed 24 November 2026}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {{METR}}(2026{\natexlab{c}})}]{metr2026modelling}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{METR}}},\ }\href@noop
-  {} {\bibinfo {title} {Impact of modeling assumptions on time horizon
-  results}},\ \bibinfo {howpublished} {research note, 20 March 2026,
-  \url{https://metr.org/notes/2026-03-20-impact-of-modelling-assumptions-on-time-horizon-results/}}
-  (\bibinfo {year} {2026}{\natexlab{c}}),\ \bibinfo {note} {accessed 24
-  November 2026}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {{METR}}(2026{\natexlab{d}})}]{metr2026th11}%
+\bibitem [{\citenamefont {{METR}}(2026{\natexlab{c}})}]{metr2026th11}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibnamefont {{METR}}},\ }\href@noop
   {} {\bibinfo {title} {Time horizon 1.1}},\ \bibinfo {howpublished} {29
   January 2026, \url{https://metr.org/blog/2026-01-29-time-horizon-1-1/}}
-  (\bibinfo {year} {2026}{\natexlab{d}}),\ \bibinfo {note} {accessed 24
+  (\bibinfo {year} {2026}{\natexlab{c}}),\ \bibinfo {note} {accessed 24
   November 2026}\BibitemShut {NoStop}%
 \end{thebibliography}%
